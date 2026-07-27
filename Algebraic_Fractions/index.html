@@ -59,6 +59,28 @@
       padding: 1.5rem 0 4rem;
     }
 
+    .page-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      margin-bottom: 1rem;
+      padding: 0.5rem 0.95rem;
+      border: 2px solid rgba(15, 122, 122, 0.25);
+      border-radius: 999px;
+      background: rgba(255,255,255,0.75);
+      color: var(--teal-deep);
+      text-decoration: none;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 700;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .page-back:hover {
+      transform: translateY(-1px);
+      background: #fff;
+      border-color: var(--teal);
+    }
+
     .hero {
       position: relative;
       min-height: min(88vh, 780px);
@@ -698,6 +720,7 @@
 <body>
   <div class="grain" aria-hidden="true"></div>
   <div class="wrap">
+    <a class="page-back" href="../levels/pre-s2.html">← Pre S2</a>
     <header class="hero">
       <h1 class="brand">Algebraic Cancel<span>Simplify Fractions</span></h1>
       <p class="tagline">Matching factors cancel out like a puzzle game. A number can split in more than one way — pick the right split, then cancel.</p>
